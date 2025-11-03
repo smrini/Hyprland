@@ -1,0 +1,483 @@
+@import "colors.css";
+
+* {
+  font-family: "JetBrains Mono Nerd Font";
+  font-size: 16px;
+}
+
+.notification {
+  background: rgba(30, 30, 46, 0.9);
+  border: 2px solid var(--primary);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 8px;
+}
+
+.notification-content {
+  color: var(--on-surface);
+}
+
+.notification-default-action {
+  background: transparent;
+  border: none;
+}
+
+.close-button {
+  background: var(--error);
+  color: var(--on-error);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.close-button:hover {
+  background: var(--error-container);
+  color: var(--on-error-container);
+}
+
+.control-center {
+  background: var(--surface);
+  border: 2px solid var(--primary);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.control-center-list {
+  background: transparent;
+}
+
+.widget-title {
+  color: var(--primary);
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.widget-dnd {
+  background: var(--surface-container-high);
+  border-radius: 8px;
+  padding: 8px;
+  margin: 8px;
+}
+
+.widget-dnd > switch {
+  background: var(--surface-container-highest);
+  border-radius: 12px;
+}
+
+.widget-dnd > switch:checked {
+  background: var(--primary);
+}
+
+/* Volume Widget */
+.widget-volume {
+  background: var(--surface-container-high);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px;
+}
+
+.widget-volume scale {
+  min-height: 8px;
+  background: var(--surface-container-highest);
+  border-radius: 6px;
+  margin: 0 7px;
+}
+
+.widget-volume scale highlight {
+  background: var(--primary);
+  border-radius: 0px;
+}
+
+.widget-volume scale slider {
+  background: var(--primary);
+  border-radius: 50%;
+  min-height: 16px;
+  min-width: 16px;
+}
+
+/* Backlight Widget */
+.widget-backlight {
+  background: var(--surface-container-high);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px;
+}
+
+.widget-backlight scale {
+  min-height: 8px;
+  background: var(--surface-container-highest);
+  border-radius: 6px;
+  margin: 0 0 0 10px;
+}
+
+.widget-backlight scale highlight {
+  background: var(--secondary);
+  border-radius: 4px;
+}
+
+.widget-backlight scale slider {
+  background: var(--secondary);
+  border-radius: 50%;
+  min-height: 16px;
+  min-width: 16px;
+}
+
+/* MPRIS Widget Enhancements */
+.widget-mpris {
+  background: var(--surface-container-high);
+  border-radius: 12px;
+  padding: 12px;
+  margin: 8px;
+}
+
+.widget-mpris-player {
+  background: var(--surface-container);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.widget-mpris-title {
+  color: var(--on-surface);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.widget-mpris-subtitle {
+  color: var(--on-surface-variant);
+  font-size: 12px;
+}
+
+.widget-mpris button {
+  background: var(--primary-container);
+  border: none;
+  border-radius: 6px;
+  color: var(--on-primary-container);
+  padding: 8px;
+  margin: 2px;
+}
+
+.widget-mpris button:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.widget-mpris button:active {
+  background: var(--primary);
+}
+
+/* Menubar Widget */
+.widget-menubar {
+  background: var(--surface-container-high);
+  border-radius: 8px;
+  padding: 8px;
+  margin: 8px;
+}
+
+.widget-menubar button {
+  background: var(--primary-container);
+  border: none;
+  border-radius: 6px;
+  color: var(--on-primary-container);
+  padding: 8px 12px;
+  font-size: 20px;
+}
+
+.widget-menubar button:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+.widget-menubar button:active {
+  background: var(--primary);
+}
+
+/* Menubar Dropdown */
+.widget-menubar menu {
+  background: var(--surface);
+  border: 2px solid var(--outline);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.widget-menubar menuitem {
+  background: transparent;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: var(--on-surface);
+}
+
+.widget-menubar menuitem:hover {
+  background: var(--surface-container-high);
+}
+
+.widget-menubar menuitem:active {
+  background: var(--primary-container);
+}
+
+/* Buttons Grid Widget */
+.widget-buttons-grid {
+  background: var(--surface-container-high);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+  background: var(--primary-container);
+  border: none;
+  border-radius: 8px;
+  color: var(--on-primary-container);
+  padding: 12px;
+  margin: 3px;
+  min-width: 80px;
+  min-height: 30px;
+  font-size: 28px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:active {
+  background: var(--primary);
+  transform: translateY(0px);
+}
+
+/* Inhibitors Widget */
+.widget-inhibitors {
+  background: var(--surface-container-high);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px;
+}
+
+.widget-inhibitors > box > h1 {
+  color: var(--error);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.widget-inhibitors button {
+  background: var(--error-container);
+  border: none;
+  border-radius: 6px;
+  color: var(--on-error-container);
+  padding: 8px 12px;
+}
+
+.widget-inhibitors button:hover {
+  background: var(--error);
+  color: var(--on-error);
+}
+
+/* Enhanced Notifications */
+.notification.critical {
+  background: var(--error-container);
+  border: 2px solid var(--error);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.8; }
+  50% { opacity: 1.0; }
+  100% { opacity: 0.8; }
+}
+
+.notification.low {
+  background: var(--surface-container);
+  border: 1px solid var(--outline);
+}
+
+.notification-icon {
+  border-radius: 8px;
+  margin-right: 12px;
+}
+
+.notification-body {
+  color: var(--on-surface);
+  margin: 4px 0;
+}
+
+.notification-time {
+  color: var(--on-surface-variant);
+  font-size: 11px;
+}
+
+/* Scrollbars */
+scrollbar {
+  background: transparent;
+  border-radius: 8px;
+  width: 8px;
+}
+
+scrollbar slider {
+  background: var(--outline-variant);
+  border-radius: 8px;
+  min-height: 20px;
+}
+
+scrollbar slider:hover {
+  background: var(--outline);
+}
+
+/* Transitions and Animations */
+* {
+  transition: all 0.2s ease;
+}
+
+.control-center {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.notification {
+  animation: slideInNotification 0.3s ease-out;
+}
+
+@keyframes slideInNotification {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Clear All Button Enhancement */
+.widget-title > button {
+  background: var(--secondary-container);
+  border: none;
+  border-radius: 6px;
+  color: var(--on-secondary-container);
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.widget-title > button:hover {
+  background: var(--secondary);
+  color: var(--on-secondary);
+}
+
+/* Notification Actions Styling */
+.notification-action {
+  background: var(--primary-container);
+  border: 1px solid var(--outline-variant);
+  border-radius: 6px;
+  color: var(--on-primary-container);
+  padding: 6px 12px;
+  margin: 4px 2px;
+  font-size: 12px;
+}
+
+.notification-action:hover {
+  background: var(--primary);
+  border-color: var(--outline);
+  color: var(--on-primary);
+}
+
+.notification-action:active {
+  background: var(--primary);
+}
+
+/* Inline Reply Styling */
+.notification-reply {
+  background: var(--surface-container-high);
+  border: 1px solid var(--outline-variant);
+  border-radius: 6px;
+  color: var(--on-surface);
+  padding: 8px 12px;
+  margin: 8px 0;
+  font-size: 12px;
+}
+
+.notification-reply:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--primary-container);
+}
+
+/* Per-app Volume Controls */
+.widget-volume .per-app-volume {
+  background: var(--surface-container);
+  border-radius: 6px;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+.widget-volume .per-app-volume .app-name {
+  color: var(--on-surface-variant);
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.widget-volume .per-app-volume scale {
+  min-height: 6px;
+}
+
+/* Image visibility enhancements */
+.notification-image {
+  border-radius: 8px;
+  margin: 8px 0;
+}
+
+/* Keyboard shortcuts indicator */
+.keyboard-shortcuts-hint {
+  color: var(--outline);
+  font-size: 10px;
+  font-style: italic;
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* Script execution feedback */
+.script-notification {
+  background: var(--tertiary-container);
+  border: 2px solid var(--tertiary);
+}
+
+.script-notification.error {
+  background: var(--error-container);
+  border: 2px solid var(--error);
+}
+
+/* Relative timestamps styling */
+.notification-timestamp {
+  color: var(--outline);
+  font-size: 10px;
+  font-style: italic;
+}
+
+/* 2FA action buttons */
+.notification-2fa-action {
+  background: var(--tertiary-container);
+  border: 1px solid var(--tertiary);
+  color: var(--on-tertiary-container);
+}
+
+.notification-2fa-action:hover {
+  background: var(--tertiary);
+  color: var(--on-tertiary);
+}
+
+/* Control center layer styling */
+.control-center.top-layer {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+

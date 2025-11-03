@@ -1,0 +1,267 @@
+/* Enhanced Rofi Configuration - Dynamic Theme with Matugen Support */
+@import "colors.rasi"
+
+configuration {
+    modi: "drun,run,filebrowser,window,combi,ssh";
+    show-icons: true;
+    font: "JetBrains Mono Nerd Font 11";
+    fullscreen: false;
+    matching: "fuzzy";
+    icon-theme: "Papirus-Dark";
+    terminal: "kitty";
+    ssh-client: "ssh";
+    ssh-command: "{terminal} {ssh-client} {host} [-p {port}]";
+    run-shell-command: "{terminal} {cmd}";
+    drun-display-format: "{name} [<span weight='light' size='small'><i>({generic})</i></span>]";
+    window-format: "{w}    {c}   {t}";
+    combi-modi: "drun,run";
+    display-drun: "  Apps";
+    display-run: "  Run";
+    display-filebrowser: "  Files";
+    display-window: "  Windows";
+    display-combi: "  All";
+    display-ssh: "  SSH";
+    sidebar-mode: true;
+    cycle: true;
+    disable-history: false;
+    sort: true;
+    sorting-method: "fzf";
+    case-sensitive: false;
+    scroll-method: 1;
+    click-to-exit: true;
+    hover-select: true;
+}
+
+* {
+    /* Semantic Color Mapping for Rofi Elements */
+    bg0: @surface;
+    bg1: @surface-container-low;
+    bg2: @surface-container;
+    fg0: @on-surface;
+    fg1: @on-surface-variant;
+    fg2: @outline;
+    accent: @primary;
+    accent-alt: @secondary;
+    urgent: @error;
+    warning: @tertiary;
+    success: @secondary;
+    
+    /* Element Colors */
+    background-color: transparent;
+    text-color: @fg0;
+    border-color: @accent;
+    
+    /* Selection Colors */
+    selected-background: @accent;
+    selected-foreground: @bg0;
+    alternate-background: @bg2;
+    
+    /* Input Colors */
+    input-background: @bg2;
+    input-foreground: @fg0;
+    input-border: @accent;
+    
+    /* Spacing and Animation */
+    spacing: 8px;
+    border-radius: 12px;
+    animation-duration: 200;
+}
+
+window {
+    transparency: "real";
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 2px solid;
+    border-color: @accent;
+    border-radius: @border-radius;
+    width: 35%;
+    height: 60%;
+    location: center;
+    anchor: center;
+    padding: 0;
+    children: [ mainbox ];
+    
+    /* Animation */
+    animation-duration: @animation-duration;
+}
+
+mainbox {
+    background-color: @bg0;
+    border-radius: @border-radius;
+    padding: 20px;
+    spacing: @spacing;
+    children: [ mode-switcher, inputbar, message, listview ];
+}
+
+mode-switcher {
+    background-color: @bg1;
+    border-radius: 8px;
+    padding: 8px;
+    spacing: 4px;
+    orientation: horizontal;
+    expand: false;
+}
+
+button {
+    background-color: transparent;
+    text-color: @fg1;
+    border-radius: 6px;
+    padding: 8px 12px;
+    vertical-align: 0.5;
+    horizontal-align: 0.5;
+}
+
+button selected {
+    background-color: @accent;
+    text-color: @bg0;
+    font-weight: bold;
+}
+
+inputbar {
+    background-color: @input-background;
+    border: 2px solid;
+    border-color: @input-border;
+    border-radius: 10px;
+    padding: 12px 16px;
+    spacing: @spacing;
+    children: [ prompt, textbox-prompt-colon, entry, case-indicator ];
+}
+
+textbox-prompt-colon {
+    text-color: @accent;
+    expand: false;
+    str: ":";
+    margin: 0 8px 0 0;
+}
+
+prompt {
+    text-color: @accent;
+    font-weight: bold;
+    padding: 0;
+    expand: false;
+}
+
+entry {
+    text-color: @input-foreground;
+    placeholder-color: @fg2;
+    placeholder: "Type to search...";
+    cursor: text;
+    expand: true;
+}
+
+case-indicator {
+    text-color: @warning;
+    expand: false;
+}
+
+listview {
+    background-color: transparent;
+    spacing: 4px;
+    cycle: true;
+    dynamic: true;
+    scrollbar: true;
+    scrollbar-width: 6px;
+    border: 0;
+    padding: 8px 0;
+    lines: 12;
+    fixed-height: false;
+}
+
+scrollbar {
+    background-color: @bg2;
+    handle-color: @accent;
+    border-radius: 3px;
+    handle-width: 6px;
+}
+
+element {
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 12px;
+    spacing: 12px;
+    orientation: horizontal;
+    cursor: pointer;
+    
+    /* Smooth transitions
+    transition: all @animation-duration ease;*/
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @fg0;
+}
+
+element normal.urgent {
+    background-color: @urgent;
+    text-color: @bg0;
+}
+
+element normal.active {
+    background-color: @success;
+    text-color: @bg0;
+}
+
+element selected.normal {
+    background-color: @selected-background;
+    text-color: @selected-foreground;
+    border: 2px solid;
+}
+
+element selected.urgent {
+    background-color: @urgent;
+    text-color: @bg0;
+}
+
+element selected.active {
+    background-color: @success;
+    text-color: @bg0;
+}
+
+element alternate.normal {
+    background-color: @alternate-background;
+    text-color: @fg0;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 36px;
+    cursor: inherit;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    cursor: inherit;
+    vertical-align: 0.5;
+    horizontal-align: 0.0;
+}
+
+/* Message box for no results */
+message {
+    background-color: @bg1;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0 0 8px 0;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: @fg1;
+    vertical-align: 0.5;
+    horizontal-align: 0.0;
+}
+
+/* Error message styling */
+error-message {
+    background-color: @urgent;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* Hover effects for better UX */
+element selected.normal {
+    background-color: @bg2;
+}
+
+element selected.normal {
+    background-color: @accent-alt;
+}

@@ -1,0 +1,95 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "spacing": 4,
+  "modules-left": [
+    "hyprland/workspaces",
+    "hyprland/window"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "network",
+    "battery",
+    "tray"
+  ],
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "on-click": "activate",
+    // NOTE: If you are using named workspaces (e.g., 'web', 'term'), you should use icons here.
+    "format-icons": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10"
+    },
+    "persistent_workspaces": {
+      "*": 5
+    }
+  },
+
+  "hyprland/window": {
+    "max-length": 50,
+    "separate-outputs": true
+  },
+
+  "clock": {
+    "interval": 1,
+    "format": "{:%H:%M:%S}",
+    "format-alt": " {:%A, %B %d, %Y}",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt>{calendar}</tt>"
+  },
+
+  "network": {
+    "format-wifi": "  {signalStrength}%", // Wi-Fi icon
+    "format-ethernet": "󰈀 {ipaddr}",   // Ethernet icon
+    "format-disconnected": "⚠ Disconnected", // Warning icon
+    "tooltip-format": "{ifname}: {ipaddr}/{cidr}",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%)\n󰈁 {ipaddr}",
+    "on-click": "kitty --class=floating -e impala"
+  },
+
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "  Muted", // Muted icon
+    "format-icons": {
+      "default": ["", "", ""] // Low, Medium, High volume icons
+    },
+    "tooltip": true,
+    "tooltip-format": "Volume: {volume}%\nDevice: {desc}",
+    "on-click": "kitty --class=floating -e wiremix"
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-charging": " {capacity}%", // Charging icon
+    "format-icons": [
+      "", // 0-20%
+      "", // 20-40%
+      "", // 40-60%
+      "", // 60-80%
+      ""  // 80-100%
+    ],
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "tooltip-format": "{timeTo}, {capacity}%",
+    "on-click": "kitty --class=floating -e btop"
+  },
+
+  "tray": {
+    "icon-size": 18,
+    "spacing": 10
+  }
+}

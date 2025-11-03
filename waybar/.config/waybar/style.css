@@ -1,0 +1,79 @@
+@import "colors.css";
+/* Global styling for all Waybar elements */
+* {
+  font-family: "JetBrainsMono Nerd Font", "JetBrainsMonoNerdFont", "JetBrains Mono", "JetBrainsMono", "monospace";
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+
+/* Main Waybar window styling */
+
+window#waybar {
+    background: @background; 
+    color: @foreground; 
+}
+
+/* Workspaces module styling */
+#workspaces button {
+  padding: 0 10px;
+  color: @color8;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+}
+
+#workspaces button.active {
+  color: @color4;
+  border-bottom: 2px solid @color4;
+}
+
+#workspaces button:hover {
+  background: 
+  alpha(@color4, 0.2);
+}
+
+/* Window title module styling */
+#window {
+  padding: 0 12px;
+  color: @foreground; /* Text color */
+}
+
+/* Common styling for right-side modules (clock, battery, etc.) */
+#clock,
+#battery,
+#network,
+#pulseaudio,
+#tray {
+  padding: 0 12px;
+  margin: 0 2px;
+  background: alpha(@color0, 0.6); /* Module background (Catppuccin Surface1) */
+  border-radius: 6px;
+}
+
+/* Battery state styling */
+#battery.charging {
+  color: #a6e3a1; /* Charging color (Catppuccin Green) */
+}
+
+#battery.warning:not(.charging) {
+  color: #fab387; /* Warning color (Catppuccin Peach) */
+}
+
+#battery.critical:not(.charging) {
+  color: #f38ba8; /* Critical color (Catppuccin Red) */
+  animation: blink 1s linear infinite;
+}
+
+/* Network state styling */
+#network.disconnected {
+  color: #f38ba8; /* Disconnected color (Catppuccin Red) */
+}
+
+/* Keyframe animation for blinking on critical battery */
+@keyframes blink {
+  50% {
+    opacity: 0.5;
+  }
+}
+

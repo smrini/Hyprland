@@ -1,0 +1,136 @@
+/* Cliphist Rofi Theme - Dynamic with Matugen Support */
+    @import "colors.rasi"
+    
+    * {
+        background-color: transparent;
+        text-color: @on-surface;
+        font: "JetBrains Mono Nerd Font 11";
+    }
+    
+    window {
+        transparency: "real";
+        background-color: rgba(0, 0, 0, 0.85);
+        border: 2px solid;
+        border-color: @primary;
+        border-radius: 12px;
+        width: 600px;
+        height: 400px;
+        location: center;
+        anchor: center;
+    }
+    
+    mainbox {
+        background-color: @surface;
+        border-radius: 12px;
+        padding: 16px;
+        spacing: 12px;
+        children: [ message, inputbar, listview ];
+    }
+    
+    message {
+        background-color: @surface-container-low;
+        border-radius: 8px;
+        padding: 12px;
+        border: 1px;
+        border-color: @outline;
+
+    }
+    
+    textbox {
+        text-color: @primary;
+        background-color: transparent;
+        vertical-align: 0.5;
+        padding: 4px;
+    }
+    
+    inputbar {
+        background-color: @surface-container;
+        border: 2px solid;
+        border-color: @primary;
+        border-radius: 10px;
+        padding: 12px;
+        spacing: 8px;
+        children: [ prompt, entry ];
+    }
+    
+    prompt {
+        text-color: @primary;
+        background-color: transparent;
+        font-weight: bold;
+        padding: 0 8px 0 0;
+    }
+    
+    entry {
+        text-color: @on-surface;
+        background-color: transparent;
+        placeholder-color: @on-surface-variant;
+        placeholder: "Search clipboard history...";
+        cursor: text;
+    }
+    
+    listview {
+        background-color: transparent;
+        spacing: 4px;
+        scrollbar: true;
+        scrollbar-width: 6px;
+        border: 0;
+        padding: 8px 4px;
+        lines: 8;
+        cycle: true;
+        dynamic: true;
+        fixed-height: false;
+    }
+    
+    scrollbar {
+        background-color: @surface-container-high;
+        handle-color: @primary;
+        border-radius: 4px;
+        handle-width: 6px;
+    }
+    
+    element {
+        background-color: transparent;
+        border-radius: 8px;
+        padding: 10px 12px;
+        spacing: 10px;
+        orientation: horizontal;
+        cursor: pointer;
+    }
+    
+    element normal.normal {
+        background-color: transparent;
+        text-color: @on-surface;
+    }
+    
+    element selected.normal {
+        background-color: @primary;
+        text-color: @on-primary;
+        border: 2px solid;
+        handle-color: @secondary;
+    }
+    
+    element alternate.normal {
+        background-color: @surface-container-low;
+        text-color: @on-surface;
+    }
+    
+    element-text {
+        background-color: transparent;
+        text-color: inherit;
+        cursor: inherit;
+        vertical-align: 0.5;
+        horizontal-align: 0.0;
+        /* Truncate long text */
+        max-width: 500px;
+    }
+    
+    element-icon {
+        background-color: transparent;
+        size: 24px;
+        cursor: inherit;
+    }
+    
+    
+    element selected.hover {
+        background-color: @secondary;
+    }
