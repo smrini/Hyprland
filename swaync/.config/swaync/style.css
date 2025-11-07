@@ -80,7 +80,7 @@
   min-height: 8px;
   background: var(--surface-container-highest);
   border-radius: 6px;
-  margin: 0 7px;
+  margin: 0 8px 0 10px;
 }
 
 .widget-volume scale highlight {
@@ -99,7 +99,7 @@
 .widget-backlight {
   background: var(--surface-container-high);
   border-radius: 8px;
-  padding: 12px;
+  padding: 12px 12px 12px 9px;
   margin: 8px;
 }
 
@@ -107,7 +107,7 @@
   min-height: 8px;
   background: var(--surface-container-highest);
   border-radius: 6px;
-  margin: 0 0 0 10px;
+  margin: 0 0 0 14px;
 }
 
 .widget-backlight scale highlight {
@@ -191,29 +191,6 @@
 
 .widget-menubar button:active {
   background: var(--primary);
-}
-
-/* Menubar Dropdown */
-.widget-menubar menu {
-  background: var(--surface);
-  border: 2px solid var(--outline);
-  border-radius: 8px;
-  padding: 8px;
-}
-
-.widget-menubar menuitem {
-  background: transparent;
-  border-radius: 6px;
-  padding: 8px 12px;
-  color: var(--on-surface);
-}
-
-.widget-menubar menuitem:hover {
-  background: var(--surface-container-high);
-}
-
-.widget-menubar menuitem:active {
-  background: var(--primary-container);
 }
 
 /* Buttons Grid Widget */
@@ -478,6 +455,6 @@ scrollbar slider:hover {
 
 /* Control center layer styling */
 .control-center.top-layer {
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 32px rgba(255, 255, 255, 0.3);
 }
 

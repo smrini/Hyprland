@@ -20,25 +20,19 @@ IMG=$(find "$WALLDIR" -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.
 sleep 0.5
 
 # Reload additional services and fallback reloads (in case post-hooks fail)
+hyprctl dispatch reload 2>/dev/null &
 {
-    hyprctl reload 2>/dev/null &
     pkill -SIGUSR2 waybar 2>/dev/null &
     pgrep swaync >/dev/null && swaync-client -R 2>/dev/null &
     pkill -SIGUSR1 kitty 2>/dev/null &
-    pgrep rofi >/dev/null && pkill rofi 2>/dev/null &
-    pgrep yazi >/dev/null && pkill -USR1 yazi 2>/dev/null &
-    pgrep btop >/dev/null && pkill -USR1 btop 2>/dev/null &
     if command -v gsettings >/dev/null 2>&1; then
         gsettings set org.gnome.desktop.interface gtk-theme '' 2>/dev/null
         sleep 0.1
         gsettings set org.gnome.desktop.interface gtk-theme 'Adwaita-dark' 2>/dev/null &
-    fi
-    if [[ -n "$QT_QPA_PLATFORMTHEME" ]]; then
-        export QT_QPA_PLATFORMTHEME="$QT_QPA_PLATFORMTHEME"
     fi
     
     wait
 } 2>/dev/null
 
 # Enhanced notification with theme info
-notify-send -t 3000 -i "$IMG" "Theme Updated" "Wallpaper: $(basename "$IMG")\nTheme regenerated for all applications" &
+notify-send -a "Wallpaper" -t 3000 "Theme Updated" &

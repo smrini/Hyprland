@@ -1,10 +1,9 @@
-	{
+{
   "positionX": "right",
   "positionY": "top",
   "layer": "overlay",
   "control-center-layer": "top",
   "layer-shell": true,
-  "cssPriority": "application",
   "control-center-margin-top": 8,
   "control-center-margin-bottom": 8,
   "control-center-margin-right": 8,
@@ -39,7 +38,7 @@
     "inhibitors",
     "title",
     "dnd",
-    "mpris", 
+    "mpris",
     "volume",
     "backlight",
     "menubar",
@@ -66,11 +65,11 @@
       "blur": true
     },
     "volume": {
-      "label": "\uf026",
+      "label": "",
       "show-per-app": true
     },
     "backlight": {
-      "label": "\udb81\udda8",
+      "label": "",
       "device": "intel_backlight"
     },
     "menubar": {
@@ -83,7 +82,7 @@
             "command": "systemctl poweroff"
           },
           {
-            "label": "󰜉", 
+            "label": "󰜉",
             "command": "systemctl reboot"
           },
           {
@@ -97,23 +96,24 @@
         ]
       },
       "menu#screenshot": {
-        "label": "\udb86\udcf5",
-        "position": "right", 
+        "label": "",
+        "position": "right",
         "actions": [
           {
-            "label": "\ueb4d",
-            "command": "hyprshot -m region"
+            "label": "",
+            "command": "hyprshot -m region",
+            "tooltip": "Capture a region of the screen"
           },
           {
-            "label": "\udb86\udcf4",
+            "label": "󱣵",
             "command": "swaync-client -c && sleep 2 && hyprshot -m window"
           },
           {
-            "label": "\ueb4d",
+            "label": "󱣵",
             "command": "hyprshot -m output"
           },
           {
-            "label": "\uf008",
+            "label": "",
             "command": "wf-recorder -g \"$(slurp)\" -f ~/Videos/recording_$(date '+%Y%m%d_%H%M%S').mp4"
           }
         ]
@@ -122,19 +122,19 @@
     "buttons-grid": {
       "actions": [
         {
-          "label": "\uf1eb",
-          "command": "impala"
+          "label": "󰖩",
+          "command": "kitty --class=scratchpad --title scratchpad -e impala"
         },
         {
-          "label": "\uf294", 
-          "command": "bluetuith"
+          "label": "󰂰",
+          "command": "kitty --class=scratchpad --title scratchpad -e bluetuith"
         },
         {
-          "label": "\ue690",
+          "label": "",
           "command": "kitty --working-directory ~/.config/hypr"
         },
         {
-          "label": "\uf4d3",
+          "label": "",
           "command": "thunar"
         }
       ]
@@ -145,4 +145,3 @@
     }
   }
 }
-

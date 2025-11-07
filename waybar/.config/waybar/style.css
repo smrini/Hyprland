@@ -45,10 +45,25 @@ window#waybar {
 #network,
 #pulseaudio,
 #tray {
-  padding: 0 12px;
+  padding: 0 10px;
   margin: 0 2px;
   background: alpha(@color0, 0.6); /* Module background (Catppuccin Surface1) */
   border-radius: 6px;
+}
+
+#custom-notification {
+  margin-right: -10px;
+}
+
+#clock {
+  margin-right: -10px;
+}
+
+/* Clock tooltip calendar styling */
+#clock tooltip {
+  background: @background;
+  border: 2px solid @color4;
+  border-radius: 8px;
 }
 
 /* Battery state styling */
@@ -67,7 +82,8 @@ window#waybar {
 
 /* Network state styling */
 #network.disconnected {
-  color: #f38ba8; /* Disconnected color (Catppuccin Red) */
+  color: #f38ba8;
+  font-size: 16px; /* Disconnected color (Catppuccin Red) */
 }
 
 /* Keyframe animation for blinking on critical battery */

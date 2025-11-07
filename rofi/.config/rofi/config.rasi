@@ -15,20 +15,18 @@ configuration {
     drun-display-format: "{name} [<span weight='light' size='small'><i>({generic})</i></span>]";
     window-format: "{w}    {c}   {t}";
     combi-modi: "drun,run";
-    display-drun: "  Apps";
-    display-run: "  Run";
-    display-filebrowser: "  Files";
-    display-window: "  Windows";
-    display-combi: "  All";
-    display-ssh: "  SSH";
+    display-drun: "Apps";
+    display-run: "Run";
+    display-filebrowser: "Files";
+    display-window: "Windows";
+    display-combi: "All";
+    display-ssh: "SSH";
     sidebar-mode: true;
     cycle: true;
     disable-history: false;
     sort: true;
     sorting-method: "fzf";
     case-sensitive: false;
-    scroll-method: 1;
-    click-to-exit: true;
     hover-select: true;
 }
 
