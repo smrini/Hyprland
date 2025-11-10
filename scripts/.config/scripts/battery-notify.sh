@@ -1,4 +1,4 @@
-#!/bin/bash
+!/bin/bash
 # Battery notification script for different states
 # Monitors: charging, discharging, full, low, and critical battery
 # Triggered by udev events for instant notifications
@@ -7,7 +7,7 @@
 BATTERY_PATH="/sys/class/power_supply/BAT0"
 LOW_THRESHOLD=20
 CRITICAL_THRESHOLD=10
-FULL_THRESHOLD=95
+FULL_THRESHOLD=100
 
 # State file to prevent duplicate notifications
 STATE_FILE="${XDG_RUNTIME_DIR:-/run/user/$UID}/battery_notification_state"
@@ -40,11 +40,6 @@ send_notification() {
     local title="$3"
     local message="$4"
     
-    # Try multiple icon strategies:
-    # 1. Try symbolic icon (modern)
-    # 2. Try non-symbolic version
-    # 3. Try generic battery icon
-    # 4. Use notification without icon as last resort
     notify-send -u "$urgency" -i "$icon" -a "Battery Monitor" -t 5000 "$title" "$message" 2>/dev/null || \
     notify-send -u "$urgency" -i "${icon%-symbolic}" -a "Battery Monitor" -t 5000 "$title" "$message" 2>/dev/null || \
     notify-send -u "$urgency" -i "battery" -a "Battery Monitor" -t 5000 "$title" "$message" 2>/dev/null || \
@@ -110,10 +105,11 @@ case "$STATUS" in
         
     "Not charging")
         # Battery plugged in but not charging (usually at 100%)
-        if [[ "$PREV_STATE" != "Not charging" ]] && [[ $CAPACITY -ge 95 ]]; then
+        if [[ "$PREV_STATE" != "Not charging-full" ]] && [[ $CAPACITY -ge 100 ]]; then
             send_notification "low" "battery-full" \
                 "Battery Full" \
                 "Battery is full and not charging (${CAPACITY}%)"
+            CURRENT_STATE="Not charging-full"
         fi
         ;;
 esac

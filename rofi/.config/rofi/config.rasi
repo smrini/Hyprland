@@ -2,7 +2,7 @@
 @import "colors.rasi"
 
 configuration {
-    modi: "drun,run,filebrowser,window,combi,ssh";
+    modi: "drun,custom-run:~/.config/rofi/custom-run.sh,filebrowser,window,config-menu:~/.config/rofi/config-menu.sh,power-menu:~/.config/rofi/power-menu.sh";
     show-icons: true;
     font: "JetBrains Mono Nerd Font 11";
     fullscreen: false;
@@ -14,13 +14,12 @@ configuration {
     run-shell-command: "{terminal} {cmd}";
     drun-display-format: "{name} [<span weight='light' size='small'><i>({generic})</i></span>]";
     window-format: "{w}    {c}   {t}";
-    combi-modi: "drun,run";
     display-drun: "Apps";
-    display-run: "Run";
+    display-custom-run: "Run";
     display-filebrowser: "Files";
     display-window: "Windows";
-    display-combi: "All";
-    display-ssh: "SSH";
+    display-config-menu: "Configs";
+    display-power-menu: "Power";
     sidebar-mode: true;
     cycle: true;
     disable-history: false;
@@ -121,13 +120,13 @@ inputbar {
     border-radius: 10px;
     padding: 12px 16px;
     spacing: @spacing;
-    children: [ prompt, textbox-prompt-colon, entry, case-indicator ];
+    children: [ prompt, entry ];
 }
 
 textbox-prompt-colon {
     text-color: @accent;
     expand: false;
-    str: ":";
+    str: "";
     margin: 0 8px 0 0;
 }
 
