@@ -1,0 +1,406 @@
+@import 'colors.css';
+
+/* Windows and Views */
+window {
+    background-color: @window_bg_color;
+    color: @window_fg_color;
+}
+
+.background {
+    background-color: @window_bg_color;
+    color: @window_fg_color;
+}
+
+/* Header Bars */
+headerbar {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+    border-color: @headerbar_border_color;
+    box-shadow: inset 0 -1px @headerbar_border_color;
+}
+
+.titlebar {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+}
+
+headerbar button {
+    color: @headerbar_fg_color;
+}
+
+headerbar button:hover {
+    background-color: alpha(@accent_bg_color, 0.15);
+    color: @headerbar_fg_color;
+}
+
+headerbar button:active,
+headerbar button:checked {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* Sidebars */
+sidebar,
+.sidebar {
+    background-color: @sidebar_bg_color;
+    color: @sidebar_fg_color;
+    border-color: @sidebar_border_color;
+}
+
+.sidebar row:selected {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* Views and Text Areas */
+.view,
+textview,
+textview text {
+    background-color: @view_bg_color;
+    color: @view_fg_color;
+}
+
+/* Cards */
+.card {
+    background-color: @card_bg_color;
+    color: @card_fg_color;
+    border-color: @border_color;
+}
+
+/* Dialogs */
+dialog {
+    background-color: @dialog_bg_color;
+    color: @dialog_fg_color;
+}
+
+/* Popovers and Menus */
+popover,
+.popover {
+    background-color: @popover_bg_color;
+    color: @popover_fg_color;
+    border: 1px solid @border_color;
+}
+
+menu,
+.menu {
+    background-color: @popover_bg_color;
+    color: @popover_fg_color;
+    border: 1px solid @border_color;
+}
+
+menubar,
+.menubar {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+}
+
+menuitem:hover,
+.menuitem:hover {
+    background-color: alpha(@accent_bg_color, 0.15);
+}
+
+menuitem:selected,
+.menuitem:selected {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* Toolbars */
+toolbar,
+.toolbar {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+    border-color: @border_color;
+}
+
+/* Buttons */
+button {
+    background-color: alpha(@accent_bg_color, 0.15);
+    color: @window_fg_color;
+    border-color: @border_color;
+}
+
+button:hover {
+    background-color: alpha(@accent_bg_color, 0.25);
+    border-color: @outline_color;
+}
+
+button:active,
+button:checked {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+button.suggested-action {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+button.destructive-action {
+    background-color: @error_bg_color;
+    color: @error_fg_color;
+}
+
+/* Entries */
+entry {
+    background-color: @view_bg_color;
+    color: @view_fg_color;
+    border-color: @border_color;
+}
+
+entry:focus {
+    border-color: @accent_bg_color;
+    box-shadow: inset 0 0 0 1px @accent_bg_color;
+}
+
+/* Notebook Tabs */
+notebook > header {
+    background-color: @headerbar_bg_color;
+    border-color: @border_color;
+}
+
+notebook > header > tabs > tab {
+    background-color: transparent;
+    color: alpha(@headerbar_fg_color, 0.7);
+}
+
+notebook > header > tabs > tab:checked {
+    background-color: @view_bg_color;
+    color: @headerbar_fg_color;
+}
+
+notebook > header > tabs > tab:hover {
+    background-color: alpha(@accent_bg_color, 0.1);
+}
+
+/* Scrollbars */
+scrollbar slider {
+    background-color: alpha(@scrollbar_outline_color, 0.5);
+    border-radius: 9999px;
+}
+
+scrollbar slider:hover {
+    background-color: alpha(@scrollbar_outline_color, 0.7);
+}
+
+scrollbar slider:active {
+    background-color: @scrollbar_outline_color;
+}
+
+/* Lists */
+list {
+    background-color: @view_bg_color;
+    color: @view_fg_color;
+}
+
+row:selected {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    font-weight: bold;
+}
+
+row:hover {
+    background-color: alpha(@accent_bg_color, 0.1);
+}
+
+/* All selection states - force visibility */
+*:selected {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+*:selected:focus {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    outline: 2px solid @accent_bg_color;
+}
+
+/* Thunar specific - fix text readability on selection */
+.thunar *:selected,
+.thunar *:selected label {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* Thunar standard view (icon and list) */
+.thunar .standard-view.frame,
+.thunar .standard-view {
+    background-color: @view_bg_color;
+}
+
+.thunar .standard-view:selected,
+.thunar .standard-view.frame:selected {
+    background-color: @accent_bg_color;
+}
+
+.thunar .standard-view:selected *,
+.thunar .standard-view:selected label {
+    color: @accent_fg_color;
+    background-color: transparent;
+}
+
+/* Thunar rubberband (drag selection) */
+.thunar rubberband {
+    background-color: alpha(@accent_bg_color, 0.3);
+    border: 1px solid @accent_bg_color;
+}
+
+/* Icon view selections (Thunar and Nautilus) */
+iconview:selected,
+iconview:selected:focus {
+    background-color: @accent_bg_color;
+}
+
+iconview:selected label,
+iconview:selected:focus label,
+iconview:selected text,
+iconview:selected:focus text {
+    color: @accent_fg_color;
+    text-shadow: none;
+    background-color: transparent;
+}
+
+iconview text:selected,
+iconview label:selected {
+    color: @accent_fg_color;
+}
+
+/* Tree view selections */
+treeview:selected,
+treeview:selected:focus {
+    background-color: @accent_bg_color;
+}
+
+treeview:selected label,
+treeview:selected:focus label {
+    color: @accent_fg_color;
+}
+
+/* File Chooser Specific Styling */
+filechooser list {
+    background-color: @view_bg_color;
+}
+
+filechooser row {
+    padding: 6px;
+    border-radius: 4px;
+}
+
+filechooser row:selected {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    outline: 3px solid @accent_bg_color;
+    outline-offset: -3px;
+    box-shadow: 0 0 0 2px @accent_bg_color, inset 0 0 0 1px @accent_fg_color;
+    font-weight: bold;
+}
+
+filechooser row:hover {
+    background-color: alpha(@accent_bg_color, 0.15);
+}
+
+filechooser row:selected:hover {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* File Chooser Icon View (Grid View) */
+filechooser iconview {
+    background-color: @view_bg_color;
+}
+
+filechooser iconview:selected {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    border: 3px solid @accent_bg_color;
+    border-radius: 6px;
+    box-shadow: 0 0 0 2px @accent_bg_color, 0 0 8px alpha(@accent_bg_color, 0.5);
+}
+
+/* Treeview selections in file chooser */
+treeview.view:selected,
+treeview.view:selected:focus {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    border: 2px solid @accent_bg_color;
+    outline: 2px solid @accent_bg_color;
+}
+
+/* Generic iconview selections */
+iconview:selected,
+iconview:selected:focus {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    border: 3px solid @accent_bg_color;
+    border-radius: 6px;
+    box-shadow: 0 0 0 2px @accent_bg_color;
+}
+
+/* Pathbar in file chooser */
+filechooser .path-bar button {
+    background-color: alpha(@accent_bg_color, 0.1);
+}
+
+filechooser .path-bar button:hover {
+    background-color: alpha(@accent_bg_color, 0.2);
+}
+
+filechooser .path-bar button:checked {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* Progress Bars */
+progressbar progress {
+    background-color: @accent_bg_color;
+}
+
+progressbar trough {
+    background-color: alpha(@accent_bg_color, 0.2);
+}
+
+/* Level Bars */
+levelbar block.filled {
+    background-color: @accent_bg_color;
+}
+
+levelbar block.empty {
+    background-color: alpha(@accent_bg_color, 0.2);
+}
+
+/* Switches */
+switch {
+    background-color: alpha(@accent_bg_color, 0.3);
+}
+
+switch:checked {
+    background-color: @accent_bg_color;
+}
+
+switch slider {
+    background-color: @window_fg_color;
+}
+
+/* Check Boxes and Radio Buttons */
+checkbutton:checked,
+radiobutton:checked {
+    color: @accent_bg_color;
+}
+
+/* Separators */
+separator {
+    background-color: @border_color;
+}
+
+/* Accent Elements */
+.accent {
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+}
+
+/* Rubberband (Drag Selection Box) */
+.rubberband,
+rubberband {
+    background-color: alpha(@accent_bg_color, 0.3);
+    border: 1px solid @accent_bg_color;
+}
