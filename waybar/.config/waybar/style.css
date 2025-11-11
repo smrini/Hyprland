@@ -42,6 +42,7 @@ window#waybar {
 /* Common styling for right-side modules (clock, battery, etc.) */
 #clock,
 #battery,
+#custom-battery,
 #network,
 #pulseaudio,
 #tray {
@@ -67,15 +68,18 @@ window#waybar {
 }
 
 /* Battery state styling */
-#battery.charging {
+#battery.charging,
+#custom-battery.charging {
   color: #a6e3a1; /* Charging color (Catppuccin Green) */
 }
 
-#battery.warning:not(.charging) {
+#battery.warning:not(.charging),
+#custom-battery.warning {
   color: #fab387; /* Warning color (Catppuccin Peach) */
 }
 
-#battery.critical:not(.charging) {
+#battery.critical:not(.charging),
+#custom-battery.critical {
   color: #f38ba8; /* Critical color (Catppuccin Red) */
   animation: blink 1s linear infinite;
 }

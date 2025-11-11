@@ -14,13 +14,12 @@
   "modules-right": [
     "pulseaudio",
     "network",
-    "battery",
+    "custom/battery",
     "tray"
   ],
   "hyprland/workspaces": {
     "format": "{icon}",
     "on-click": "activate",
-    // NOTE: If you are using named workspaces (e.g., 'web', 'term'), you should use icons here.
     "format-icons": {
       "1": "1",
       "2": "2",
@@ -32,9 +31,6 @@
       "8": "8",
       "9": "9",
       "10": "10"
-    },
-    "persistent_workspaces": {
-      "*": 5
     }
   },
   "hyprland/window": {
@@ -86,7 +82,7 @@
     "exec": "swaync-client -swb",
     "on-click": "swaync-client -t -sw",
     "on-click-right": "swaync-client -d -sw",
-    "escape": true,
+    "escape": true
   },
   "network": {
     "format-wifi": "  {signalStrength}%", // Wi-Fi icon
@@ -98,40 +94,23 @@
   },
   "pulseaudio": {
     "format": "{icon}  {volume}%",
-    "format-muted": "  Muted", // Muted icon
+    "format-muted": "  Muted", // Muted icon
     "format-icons": {
       "default": [
-        "",
-        "",
-        ""
+        "",
+        "",
+        ""
       ] // Low, Medium, High volume icons
     },
     "tooltip": true,
     "tooltip-format": "Volume: {volume}%\nDevice: {desc}",
     "on-click": "kitty --class=scratchpad --title scratchpad -e wiremix"
   },
-  "battery": {
-    "format": "{icon} {capacity}%",
-    "format-charging": " {capacity}%", // Charging icon
-    "format-icons": [
-      "󰂃",  //10%
-      "󰁻",  //20%
-      "󰁼",  //30%
-      "󰁽",  //40%
-      "󰁾",  //50%
-      "󰁿",  //60%
-      "󰂀",  //70%
-      "󰂁",  //80%
-      "󰂂",  //90%
-      "󰁹"   //100%
-
-
-    ],
-    "states": {
-      "warning": 30,
-      "critical": 10
-    },
-    "tooltip-format": "󱧥 {timeTo}, {capacity}%",
+  "custom/battery": {
+    "exec": "~/.config/waybar/battery-info.sh",
+    "return-type": "json",
+    "interval": 5,
+    "format": "{}",
     "on-click": "kitty --class=scratchpad --title scratchpad -e btop"
   },
   "tray": {
