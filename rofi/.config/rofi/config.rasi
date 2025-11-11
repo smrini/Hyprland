@@ -9,13 +9,11 @@ configuration {
     matching: "fuzzy";
     icon-theme: "Papirus-Dark";
     terminal: "kitty";
-    ssh-client: "ssh";
-    ssh-command: "{terminal} {ssh-client} {host} [-p {port}]";
     run-shell-command: "{terminal} {cmd}";
     drun-display-format: "{name} [<span weight='light' size='small'><i>({generic})</i></span>]";
     window-format: "{w}    {c}   {t}";
     display-drun: "Apps";
-    display-custom-run: "Run";
+    display-custom-run: "Run"
     display-filebrowser: "Files";
     display-window: "Windows";
     display-config-menu: "Configs";
@@ -177,9 +175,6 @@ element {
     spacing: 12px;
     orientation: horizontal;
     cursor: pointer;
-    
-    /* Smooth transitions
-    transition: all @animation-duration ease;*/
 }
 
 element normal.normal {

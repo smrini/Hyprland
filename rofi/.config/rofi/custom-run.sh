@@ -5,18 +5,35 @@
 
 # Define your custom commands
 commands=(
-    " Terminal|kitty"
-    " Browser|zen-browser"
-    " File Manager|thunar"
-    " Code Editor|code"
+    " ifconfig|kitty --hold -e ifconfig"
+    # System commands that show output and wait
+    " Disk Usage|kitty --hold -e df -h"
+    " Memory Info|kitty --hold -e free -h"
+    " CPU Info|kitty --hold -e lscpu"
+
+    # Launch GUI apps
+    "󰈹 Firefox|firefox"
+    " Discord|discord"
+    " Spotify|spotify"
+
+    # Run scripts
+    " My Script|/path/to/your/script.sh"
+
+    # Terminal programs (interactive)
+    " Text Editor|kitty -e nvim"
+    " Package Manager|kitty -e yay"
+
+    # Commands with pipes/complex syntax
+    " Search Files|kitty --hold -e sh -c 'find ~ -type f | head -20'"
+
     " Network Manager|kitty -e impala"
     " Bluetooth|kitty -e bluetuith"
     " System Monitor|kitty -e btop"
     " File Explorer|kitty -e yazi"
-    "󰌌 Clipboard History|cliphist list | rofi -dmenu | cliphist decode | wl-copy"
+    " Clipboard History|cliphist list | rofi -dmenu | cliphist decode | wl-copy"
     " Wallpaper|~/.config/scripts/switch-wallpaper.sh"
     " Lock Screen|hyprlock"
-    "󰗼 Logout|hyprctl dispatch exit"
+    " Logout|hyprctl dispatch exit"
     " Reboot|systemctl reboot"
     " Shutdown|systemctl poweroff"
 )

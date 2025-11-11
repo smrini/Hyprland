@@ -127,10 +127,9 @@ setopt AUTO_CD CDABLE_VARS CORRECT GLOB_DOTS NO_BEEP PROMPT_SUBST PUSHD_IGNORE_D
 # ===== Key Bindings =====
 bindkey -e
 if command -v fzf &>/dev/null; then
-  bindkey '^R' fzf-history-widget
-  bindkey '^T' fzf-file-widget
-  # bindkey '^F' fcd
-  bindkey '\ec' fzf-cd-widget
+  bindkey '^H' fzf-history-widget
+  bindkey '^F' fzf-file-widget
+  bindkey '^D' fzf-cd-widget
 fi
 bindkey '^[[1;5C' forward-word
 bindkey '^[[1;5D' backward-word
@@ -168,8 +167,7 @@ elif [[ -f "$HOME/dotfiles/shell/env.zsh" ]]; then
   source "$HOME/dotfiles/shell/env.zsh"
 fi
 
-# ===== Plugin Config =====
-# ===== Plugin Config =====
+
 # ===== Plugin Config =====
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=240'
 ZSH_AUTOSUGGEST_STRATEGY=(history completion)

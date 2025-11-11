@@ -76,6 +76,11 @@
   margin: 8px;
 }
 
+.widget-volume label {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+}
+
 .widget-volume scale {
   min-height: 8px;
   background: var(--surface-container-highest);
@@ -406,6 +411,24 @@ scrollbar slider:hover {
 
 .widget-volume .per-app-volume scale {
   min-height: 6px;
+}
+
+/* Volume dropdown/expander button */
+.widget-volume > box > button {
+  background: var(--surface-container-highest);
+  color: var(--on-surface-variant);
+  border-radius: 6px;
+  padding: 4px;
+}
+
+.widget-volume > box > button:hover {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+
+.widget-volume > box > button:active {
+  background: var(--primary);
+  color: var(--on-primary);
 }
 
 /* Image visibility enhancements */

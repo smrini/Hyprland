@@ -2,38 +2,38 @@
 /* Generated with Matugen */
 
 :root {
-  --background: #1a110e;
-  --surface: #1a110e;
-  --surface-container: #271e1a;
-  --surface-container-high: #322824;
-  --surface-container-highest: #3d322f;
-  --surface-bright: #423733;
+  --background: #111318;
+  --surface: #111318;
+  --surface-container: #1d2024;
+  --surface-container-high: #282a2f;
+  --surface-container-highest: #33353a;
+  --surface-bright: #37393e;
   
-  --primary: #ffb59a;
-  --primary-container: #71361d;
-  --on-primary: #552009;
-  --on-primary-container: #ffdbce;
+  --primary: #aac7ff;
+  --primary-container: #274777;
+  --on-primary: #0a305f;
+  --on-primary-container: #d6e3ff;
   
-  --secondary: #e7beaf;
-  --secondary-container: #5d4035;
-  --on-secondary: #442a20;
-  --on-secondary-container: #ffdbce;
+  --secondary: #bec6dc;
+  --secondary-container: #3e4759;
+  --on-secondary: #283141;
+  --on-secondary-container: #dae2f9;
   
-  --tertiary: #d5c78e;
-  --tertiary-container: #50471a;
-  --on-tertiary: #383005;
-  --on-tertiary-container: #f1e3a8;
+  --tertiary: #dcbce0;
+  --tertiary-container: #573e5c;
+  --on-tertiary: #3f2844;
+  --on-tertiary-container: #f9d8fd;
   
   --error: #ffb4ab;
   --error-container: #93000a;
   --on-error: #690005;
   --on-error-container: #ffdad6;
   
-  --on-surface: #f1dfd9;
-  --on-surface-variant: #d8c2bb;
+  --on-surface: #e2e2e9;
+  --on-surface-variant: #c4c6d0;
   
-  --outline: #a08d86;
-  --outline-variant: #53433e;
+  --outline: #8e9099;
+  --outline-variant: #44474e;
   
   --shadow: #000000;
   --scrim: #000000;

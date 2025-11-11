@@ -1,11 +1,11 @@
 # : Manager [[[
 
 [manager]
-cwd = { fg = "#f1dfd9" }
+cwd = { fg = "#e2e2e9" }
 
 # Tab
-tab_active = { fg = "#552009", bg = "#ffb59a", bold = true }
-tab_inactive = { fg = "#ffdbce", bg = "#380d00" }
+tab_active = { fg = "#0a305f", bg = "#aac7ff", bold = true }
+tab_inactive = { fg = "#d6e3ff", bg = "#001b3e" }
 tab_width = 1
 
 # Find
@@ -13,19 +13,19 @@ find_keyword = { fg = "#ffb4ab", bold = true, italic = true, underline = true }
 find_position = { fg = "#ffb4ab", bold = true, italic = true }
 
 # Marker
-marker_copied = { fg = "#e3c750", bg = "#e3c750" }
-marker_cut = { fg = "#f1e3a8", bg = "#f1e3a8" }
+marker_copied = { fg = "#ea77f8", bg = "#ea77f8" }
+marker_cut = { fg = "#f9d8fd", bg = "#f9d8fd" }
 marker_marked = { fg = "#ffb4ab", bg = "#ffb4ab" }
-marker_selected = { fg = "#d5c78e", bg = "#d5c78e" }
+marker_selected = { fg = "#dcbce0", bg = "#dcbce0" }
 
 # Count
-count_copied = { fg = "#211b00", bg = "#f1e3a8" }
-count_cut = { fg = "#211b00", bg = "#f1e3a8" }
-count_selected = { fg = "#552009", bg = "#d5c78e" }
+count_copied = { fg = "#28132e", bg = "#f9d8fd" }
+count_cut = { fg = "#28132e", bg = "#f9d8fd" }
+count_selected = { fg = "#0a305f", bg = "#dcbce0" }
 
 # Border
 border_symbol = "│"
-border_style  = { fg = "#ffb59a" }
+border_style  = { fg = "#aac7ff" }
 
 # : ]]]
 
@@ -35,32 +35,32 @@ border_style  = { fg = "#ffb59a" }
 [status]
 separator_open = "🭁"
 separator_close = "🭠"
-separator_style = { bg = "#552009", fg = "#F4A261" }
+separator_style = { bg = "#0a305f", fg = "#F4A261" }
 
 [mode]
 # Mode
-normal_main = { bg = "#ffb59a", fg = "#552009", bold = true }
-normal_alt  = { bg = "#53433e", fg = "#d8c2bb" }
+normal_main = { bg = "#aac7ff", fg = "#0a305f", bold = true }
+normal_alt  = { bg = "#44474e", fg = "#c4c6d0" }
 
 # Select mode
-select_main = { bg = "#e7beaf", fg = "#442a20", bold = true }
-select_alt  = { bg = "#53433e", fg = "#d8c2bb" }
+select_main = { bg = "#bec6dc", fg = "#283141", bold = true }
+select_alt  = { bg = "#44474e", fg = "#c4c6d0" }
 
 # Unset mode
-unset_main = { bg = "#d5c78e", fg = "#383005", bold = true }
-unset_alt  = { bg = "#53433e", fg = "#d8c2bb" }
+unset_main = { bg = "#dcbce0", fg = "#3f2844", bold = true }
+unset_alt  = { bg = "#44474e", fg = "#c4c6d0" }
 
 # Progress
 progress_label = { bold = true }
-progress_normal = { fg = "#ffb59a", bg = "#423733" }
-progress_error = { fg = "#ffb4ab", bg = "#423733" }
+progress_normal = { fg = "#aac7ff", bg = "#37393e" }
+progress_error = { fg = "#ffb4ab", bg = "#37393e" }
 
 # Permissions
-permissions_t = { fg = "#c35f3a" }
-permissions_w = { fg = "#938137" }
+permissions_t = { fg = "#5b6fa6" }
+permissions_w = { fg = "#a553b0" }
 permissions_x = { fg = "#ff2b12" }
-permissions_r = { fg = "#dcb924" }
-permissions_s = { fg = "#ff6b35" }
+permissions_r = { fg = "#e346f6" }
+permissions_s = { fg = "#3d7bff" }
 
 # : ]]]
 
@@ -68,8 +68,8 @@ permissions_s = { fg = "#ff6b35" }
 # : Select [[[
 
 [select]
-border = { fg = "#ffb59a" }
-active = { fg = "#d5c78e", bold = true }
+border = { fg = "#aac7ff" }
+active = { fg = "#dcbce0", bold = true }
 inactive = {}
 
 # : ]]]
@@ -78,8 +78,8 @@ inactive = {}
 # : Input [[[
 
 [input]
-border = { fg = "#ffb59a" }
-value = { fg = "#f1dfd9" }
+border = { fg = "#aac7ff" }
+value = { fg = "#e2e2e9" }
 
 # : ]]]
 
@@ -87,7 +87,7 @@ value = { fg = "#f1dfd9" }
 # : Completion [[[
 
 [completion]
-border = { fg = "#ffb59a", bg = "#552009" }
+border = { fg = "#aac7ff", bg = "#0a305f" }
 
 # : ]]]
 
@@ -95,9 +95,9 @@ border = { fg = "#ffb59a", bg = "#552009" }
 # : Tasks [[[
 
 [tasks]
-border = { fg = "#ffb59a" }
+border = { fg = "#aac7ff" }
 title = {}
-hovered = { fg = "#f1e3a8", underline = true }
+hovered = { fg = "#f9d8fd", underline = true }
 
 # : ]]]
 
@@ -106,12 +106,12 @@ hovered = { fg = "#f1e3a8", underline = true }
 
 [which]
 cols = 3
-mask = { bg = "#423733" }
-cand = { fg = "#ffb59a" }
-rest = { fg = "#552009" }
-desc = { fg = "#f1dfd9" }
+mask = { bg = "#37393e" }
+cand = { fg = "#aac7ff" }
+rest = { fg = "#0a305f" }
+desc = { fg = "#e2e2e9" }
 separator = " ▶ "
-separator_style = { fg = "#f1dfd9" }
+separator_style = { fg = "#e2e2e9" }
 
 # : ]]]
 
@@ -119,9 +119,9 @@ separator_style = { fg = "#f1dfd9" }
 # : Help [[[
 
 [help]
-on = { fg = "#f1dfd9" }
-run = { fg = "#f1dfd9" }
-footer = { fg = "#442a20", bg = "#e7beaf" }
+on = { fg = "#e2e2e9" }
+run = { fg = "#e2e2e9" }
+footer = { fg = "#283141", bg = "#bec6dc" }
 
 # : ]]]
 
@@ -129,8 +129,8 @@ footer = { fg = "#442a20", bg = "#e7beaf" }
 # : Notify [[[
 
 [notify]
-title_info = { fg = "#d5c78e" }
-title_warn = { fg = "#ffb59a" }
+title_info = { fg = "#dcbce0" }
+title_warn = { fg = "#aac7ff" }
 title_error = { fg = "#ffb4ab" }
 
 # : ]]]
@@ -158,8 +158,8 @@ rules = [
     { name = "*", is = "exec", fg = "#ffdad6" },
 
     # Fallback
-    { name = "*", fg = "#f1dfd9" },
-    { name = "*/", fg = "#ffb59a" },
+    { name = "*", fg = "#e2e2e9" },
+    { name = "*/", fg = "#aac7ff" },
 ]
 
 # : ]]]

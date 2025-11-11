@@ -94,12 +94,12 @@
   },
   "pulseaudio": {
     "format": "{icon}  {volume}%",
-    "format-muted": "  Muted", // Muted icon
+    "format-muted": "  Muted", // Muted icon
     "format-icons": {
       "default": [
-        "",
-        "",
-        ""
+        "",
+        "",
+        ""
       ] // Low, Medium, High volume icons
     },
     "tooltip": true,
