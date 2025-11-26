@@ -2,27 +2,27 @@
 /* Generated with Matugen */
 
 :root {
-  --background: #111318;
-  --surface: #111318;
-  --surface-container: #1d2024;
+  --background: #121318;
+  --surface: #121318;
+  --surface-container: #1e1f25;
   --surface-container-high: #282a2f;
-  --surface-container-highest: #33353a;
-  --surface-bright: #37393e;
+  --surface-container-highest: #33343a;
+  --surface-bright: #38393f;
   
-  --primary: #aac7ff;
-  --primary-container: #274777;
-  --on-primary: #0a305f;
-  --on-primary-container: #d6e3ff;
+  --primary: #b2c5ff;
+  --primary-container: #304578;
+  --on-primary: #172e60;
+  --on-primary-container: #dae2ff;
   
-  --secondary: #bec6dc;
-  --secondary-container: #3e4759;
-  --on-secondary: #283141;
-  --on-secondary-container: #dae2f9;
+  --secondary: #c0c6dd;
+  --secondary-container: #404659;
+  --on-secondary: #2a3042;
+  --on-secondary-container: #dce2f9;
   
-  --tertiary: #dcbce0;
-  --tertiary-container: #573e5c;
-  --on-tertiary: #3f2844;
-  --on-tertiary-container: #f9d8fd;
+  --tertiary: #e1bbdd;
+  --tertiary-container: #5a3d59;
+  --on-tertiary: #412742;
+  --on-tertiary-container: #fed7f9;
   
   --error: #ffb4ab;
   --error-container: #93000a;
@@ -30,10 +30,10 @@
   --on-error-container: #ffdad6;
   
   --on-surface: #e2e2e9;
-  --on-surface-variant: #c4c6d0;
+  --on-surface-variant: #c5c6d0;
   
-  --outline: #8e9099;
-  --outline-variant: #44474e;
+  --outline: #8f9099;
+  --outline-variant: #45464f;
   
   --shadow: #000000;
   --scrim: #000000;
