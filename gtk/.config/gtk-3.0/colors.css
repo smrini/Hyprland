@@ -4,52 +4,52 @@
 */
 
 /* Primary accent colors */
-@define-color accent_color #b2c5ff;
-@define-color accent_bg_color #b2c5ff;
-@define-color accent_fg_color #172e60;
+@define-color accent_color #b8c3ff;
+@define-color accent_bg_color #b8c3ff;
+@define-color accent_fg_color #202c61;
 
 /* Window colors */
 @define-color window_bg_color #121318;
-@define-color window_fg_color #e2e2e9;
+@define-color window_fg_color #e3e1e9;
 
 /* Headerbar colors */
-@define-color headerbar_bg_color #1e1f25;
-@define-color headerbar_fg_color #e2e2e9;
+@define-color headerbar_bg_color #1f1f25;
+@define-color headerbar_fg_color #e3e1e9;
 @define-color headerbar_border_color #45464f;
 @define-color headerbar_backdrop_color @headerbar_bg_color;
 @define-color headerbar_shade_color #000000;
 
 /* View colors */
 @define-color view_bg_color #121318;
-@define-color view_fg_color #e2e2e9;
+@define-color view_fg_color #e3e1e9;
 
 /* Card colors */
-@define-color card_bg_color #1a1b21;
-@define-color card_fg_color #e2e2e9;
+@define-color card_bg_color #1b1b21;
+@define-color card_fg_color #e3e1e9;
 @define-color card_shade_color #000000;
 
 /* Dialog colors */
-@define-color dialog_bg_color #282a2f;
-@define-color dialog_fg_color #e2e2e9;
+@define-color dialog_bg_color #292a2f;
+@define-color dialog_fg_color #e3e1e9;
 
 /* Popover colors */
-@define-color popover_bg_color #1e1f25;
-@define-color popover_fg_color #e2e2e9;
+@define-color popover_bg_color #1f1f25;
+@define-color popover_fg_color #e3e1e9;
 
 /* Sidebar colors */
-@define-color sidebar_bg_color #1a1b21;
-@define-color sidebar_fg_color #c5c6d0;
+@define-color sidebar_bg_color #1b1b21;
+@define-color sidebar_fg_color #c6c5d0;
 @define-color sidebar_border_color #45464f;
 @define-color sidebar_backdrop_color @sidebar_bg_color;
 
 /* Secondary colors */
-@define-color secondary_bg_color #404659;
-@define-color secondary_fg_color #dce2f9;
+@define-color secondary_bg_color #424659;
+@define-color secondary_fg_color #dfe1f9;
 
 /* Success colors */
-@define-color success_color #e1bbdd;
-@define-color success_bg_color #5a3d59;
-@define-color success_fg_color #fed7f9;
+@define-color success_color #e4bad9;
+@define-color success_bg_color #5c3c56;
+@define-color success_fg_color #ffd7f3;
 
 /* Warning colors */
 @define-color warning_color #ffb4ab;
@@ -63,7 +63,7 @@
 
 /* Border and outline colors */
 @define-color border_color #45464f;
-@define-color outline_color #8f9099;
+@define-color outline_color #90909a;
 
 /* Legacy GTK3 compatibility */
 @define-color theme_bg_color @window_bg_color;
