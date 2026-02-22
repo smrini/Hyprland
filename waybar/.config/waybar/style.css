@@ -45,6 +45,7 @@ window#waybar {
 #custom-battery,
 #network,
 #pulseaudio,
+#cpu,
 #tray {
   padding: 0 10px;
   margin: 0 2px;
@@ -95,5 +96,18 @@ window#waybar {
   50% {
     opacity: 0.5;
   }
+}
+
+/* CPU module */
+#cpu {
+  color: @foreground;
+}
+
+#cpu.warning {
+  color: #f9e2af;
+}
+
+#cpu.critical {
+  color: #f38ba8;
 }
 

@@ -38,3 +38,6 @@ export MANPATH=/usr/local/man:${MANPATH}
 export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:${PKG_CONFIG_PATH}
 
 # End of dotfiles copy of .zshenv
+
+# XDG base dirs — needed for app overrides in ~/.local/share/applications/
+export XDG_DATA_DIRS="${XDG_DATA_HOME:-$HOME/.local/share}:/usr/local/share:/usr/share"
