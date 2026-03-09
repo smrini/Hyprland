@@ -12,7 +12,7 @@ commands=(
     " CPU Info|kitty --hold -e lscpu"
 
     # Launch GUI apps
-    "󰈹 Firefox|firefox"
+    " Firefox|firefox"
     " Discord|discord"
     " Spotify|spotify"
 
@@ -22,6 +22,7 @@ commands=(
     # Terminal programs (interactive)
     " Text Editor|kitty -e nvim"
     " Package Manager|kitty -e yay"
+    " Pacsea|kitty -e pacsea"
 
     # Commands with pipes/complex syntax
     " Search Files|kitty --hold -e sh -c 'find ~ -type f | head -20'"
