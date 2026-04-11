@@ -481,3 +481,7 @@ scrollbar slider:hover {
   box-shadow: 0 8px 32px rgba(255, 255, 255, 0.3);
 }
 
+/*Notification icon radius adjustment */
+image {
+  border-radius: 0px;  /* Change from circular (50%) to rounded square */
+}

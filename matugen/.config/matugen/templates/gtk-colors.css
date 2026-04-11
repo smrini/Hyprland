@@ -65,6 +65,8 @@
 @define-color border_color {{colors.outline_variant.default.hex}};
 @define-color outline_color {{colors.outline.default.hex}};
 
+@define-color scrollbar_outline_color {{colors.outline.default.hex}};
+
 /* Legacy GTK3 compatibility */
 @define-color theme_bg_color @window_bg_color;
 @define-color theme_fg_color @window_fg_color;
@@ -81,4 +83,3 @@
 @define-color theme_unfocused_text_color @theme_unfocused_fg_color;
 @define-color theme_unfocused_selected_bg_color mix(@accent_bg_color, @window_bg_color, 0.5);
 @define-color theme_unfocused_selected_fg_color @theme_unfocused_fg_color;
-
