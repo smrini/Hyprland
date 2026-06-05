@@ -3,10 +3,11 @@
 # Keep only safe, non-interactive-producing exports here.
 
 # Editor / pager / browser defaults
-export EDITOR=${EDITOR:-nvim}
-export VISUAL=${VISUAL:-$EDITOR}
+export EDITOR="kitty -e nvim"
+export VISUAL="code"
+export TERMINAL="code"
 export PAGER=${PAGER:-less}
-export BROWSER=${BROWSER:-firefox}
+export BROWSER=${BROWSER:-zen}
 
 # Less configuration
 export LESS='-R -i -w -M -z-4'
@@ -41,3 +42,5 @@ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig:${PKG_CONFIG_PATH}
 
 # XDG base dirs — needed for app overrides in ~/.local/share/applications/
 export XDG_DATA_DIRS="${XDG_DATA_HOME:-$HOME/.local/share}:/usr/local/share:/usr/share"
+
+export PATH="$PATH:/home/smrini/.cargo/bin"

@@ -1,10 +1,32 @@
 #!/bin/bash
 
 WALLDIR="$HOME/Pictures/Wallpapers"
+HYPRLOCK_CONF="$HOME/.config/hypr/hyprlock.conf"
 
 # Fast image selection
 IMG=$(find "$WALLDIR" -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.webp" \) | shuf -n1)
 [[ -z "$IMG" ]] && exit 1
+
+# Keep hyprlock's background image in sync with the selected wallpaper
+if [[ -f "$HYPRLOCK_CONF" ]]; then
+    tmpfile=$(mktemp)
+    awk -v img="$IMG" '
+        BEGIN { updated = 0 }
+        {
+            if ($0 ~ /^[[:space:]]*path[[:space:]]*=/) {
+                print "    path = " img
+                updated = 1
+                next
+            }
+            print
+        }
+        END {
+            if (!updated) {
+                exit 1
+            }
+        }
+    ' "$HYPRLOCK_CONF" > "$tmpfile" && mv "$tmpfile" "$HYPRLOCK_CONF" || rm -f "$tmpfile"
+fi
 
 # Set wallpaper and generate theme in parallel
 {

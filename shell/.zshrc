@@ -12,20 +12,21 @@ if [[ $- == *i* && ! -f $HOME/.local/share/zinit/zinit.git/zinit.zsh ]]; then
 fi
 
 source "$HOME/.local/share/zinit/zinit.git/zinit.zsh"
-autoload -Uz _zinit && (( ${+_comps} )) && _comps[zinit]=_zinit
+autoload -Uz _zinit && ((${+_comps})) && _comps[zinit]=_zinit
 
 # ===== Plugins =====
 zinit wait lucid for \
   atinit"ZINIT[COMPINIT_OPTS]=-C; zicompinit; zicdreplay" \
-    zdharma-continuum/fast-syntax-highlighting \
+  zdharma-continuum/fast-syntax-highlighting \
   atload"!_zsh_autosuggest_start" \
-    zsh-users/zsh-autosuggestions \
+  zsh-users/zsh-autosuggestions \
   blockf zsh-users/zsh-completions \
   jeffreytse/zsh-vi-mode \
   MichaelAquilina/zsh-you-should-use \
   hlissner/zsh-autopair
 
-zinit ice depth=1; zinit light romkatv/powerlevel10k
+zinit ice depth=1
+zinit light romkatv/powerlevel10k
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 command -v thefuck &>/dev/null && eval "$(thefuck --alias)"
 
@@ -59,17 +60,17 @@ fi
 # ===== FZF =====
 if command -v fzf &>/dev/null; then
   eval "$(fzf --zsh)"
-  
+
   if command -v fd &>/dev/null; then
     export FZF_DEFAULT_COMMAND='fd --type f --hidden --follow --exclude .git --exclude node_modules'
     export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
     export FZF_ALT_C_COMMAND='fd --type d --hidden --follow --exclude .git --exclude node_modules'
   fi
-  
+
   export FZF_DEFAULT_OPTS="--height 60% --layout=reverse --border=rounded --margin=1,2 --padding=1 --inline-info --multi --preview-window=right:50%:wrap:border-left --bind 'ctrl-/:toggle-preview,ctrl-a:select-all,ctrl-d:deselect-all' --color=fg:#f8f8f2,bg:#282a36,hl:#bd93f9,fg+:#f8f8f2,bg+:#44475a,hl+:#bd93f9,info:#ffb86c,prompt:#50fa7b,pointer:#ff79c6,marker:#ff79c6,spinner:#ffb86c,header:#6272a4"
-  
+
   command -v bat &>/dev/null && export FZF_CTRL_T_OPTS="--preview 'bat --style=numbers --color=always --line-range :500 {}'"
-  
+
   # FZF functions
   fe() {
     local files
@@ -77,18 +78,21 @@ if command -v fzf &>/dev/null; then
       --preview 'bat --color=always --line-range :500 {}'))
     [[ -n "$files" ]] && ${EDITOR:-nvim} "${files[@]}"
   }
-  
+
   fcd() {
     local dir
-    dir=$(fd --type d --hidden --follow --exclude .git 2>/dev/null | \
+    dir=$(fd --type d --hidden --follow --exclude .git 2>/dev/null |
       fzf --query="$1" --select-1 --exit-0)
     [[ -n "$dir" ]] && cd "$dir"
   }
-  
+
   frg() {
-    command -v rg &>/dev/null || { echo "ripgrep not found"; return 1; }
-    rg --color=always --line-number --no-heading --smart-case "${*:-}" | \
-    fzf --ansi --delimiter : \
+    command -v rg &>/dev/null || {
+      echo "ripgrep not found"
+      return 1
+    }
+    rg --color=always --line-number --no-heading --smart-case "${*:-}" |
+      fzf --ansi --delimiter : \
         --preview 'bat --color=always {1} --highlight-line {2}' \
         --preview-window 'up,60%,border-bottom,+{2}+3/3,~3' \
         --bind 'enter:become(${EDITOR:-nvim} {1} +{2})'
@@ -113,7 +117,10 @@ alias gsh='git stash'
 alias gshp='git stash pop'
 
 gcl() { git clone "$1" && cd "$(basename "$1" .git)"; }
-command -v delta &>/dev/null && { export GIT_PAGER=delta; alias gd='git diff --color=always | delta'; }
+command -v delta &>/dev/null && {
+  export GIT_PAGER=delta
+  alias gd='git diff --color=always | dgdlta'
+}
 
 # ===== History =====
 HISTFILE=~/.zsh_history
@@ -141,6 +148,7 @@ bindkey '^[[A' history-search-backward
 bindkey '^[[B' history-search-forward
 
 # ===== Common Aliases =====
+alias cls='clear'
 alias ..='cd ..'
 alias ...='cd ../..'
 alias ....='cd ../../..'
@@ -157,6 +165,11 @@ alias cp='cp -i'
 alias mv='mv -i'
 alias rm='rm -i'
 alias ln='ln -i'
+alias nano='nvim'
+alias 'sudo nano'='sudo nvim'
+
+# ===== Dev Aliases =====
+alias vc= 'code . && sleep 0.3 && exit'
 
 # ===== Plugin Config =====
 # NOTE: Environment variables are managed in ~/.zshenv (sourced on all shells)
@@ -166,7 +179,6 @@ elif [[ -f "$HOME/dotfiles/shell/env.zsh" ]]; then
   # fallback to dotfiles copy if ~/.zshenv is missing
   source "$HOME/dotfiles/shell/env.zsh"
 fi
-
 
 # ===== Plugin Config =====
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=240'
@@ -190,5 +202,4 @@ zstyle ':completion:*' cache-path "$HOME/.zcompcache"
 zstyle ':completion:*:descriptions' format '%F{yellow}-- %d --%f'
 zstyle ':completion:*:warnings' format '%F{red}-- no matches found --%f'
 
-
-
+eval "$(ShiftTab --init zsh)"

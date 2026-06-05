@@ -1,0 +1,46 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# config-menu.overrides
+# Lives in the same directory as config-menu.sh
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Scan directory (overridden by --dir flag or the in-menu picker) ──────────
+[scan_dir]
+~/.config
+
+
+# ── Blacklist ────────────────────────────────────────────────────────────────
+# Hide entire categories (top-level directory names, case-sensitive):
+[blacklist]
+pulse
+systemd
+dconf
+eog
+configstore
+lazygit
+Code
+go
+bluetuith
+thefuck
+Thunar
+zen
+xfce4
+yay
+mimeapps.list
+
+# Hide specific files inside a category (category/filename):
+# hypr/user-overrides.conf
+# waybar/test.css
+
+
+# ── Manual entries ───────────────────────────────────────────────────────────
+# Add entries to auto-scanned categories, or create brand-new ones.
+# Format:  Label|~/path/to/file
+#
+# Entries added to an existing scanned dir appear below the auto-scanned files.
+# Entries in a category with no matching directory create a new menu entry.
+
+[add:Others]
+Zsh|~/.zshrc
+Zshenv|~.zshenv
+Git Config|~/.gitconfig
+SSH Config|~/.ssh/config

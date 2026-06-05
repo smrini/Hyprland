@@ -4,9 +4,9 @@
 */
 
 /* Primary accent colors */
-@define-color accent_color #a0cafd;
-@define-color accent_bg_color #a0cafd;
-@define-color accent_fg_color #003258;
+@define-color accent_color #a3c9fe;
+@define-color accent_bg_color #a3c9fe;
+@define-color accent_fg_color #00315c;
 
 /* Window colors */
 @define-color window_bg_color #111418;
@@ -15,7 +15,7 @@
 /* Headerbar colors */
 @define-color headerbar_bg_color #1d2024;
 @define-color headerbar_fg_color #e1e2e8;
-@define-color headerbar_border_color #42474e;
+@define-color headerbar_border_color #43474e;
 @define-color headerbar_backdrop_color @headerbar_bg_color;
 @define-color headerbar_shade_color #000000;
 
@@ -38,18 +38,18 @@
 
 /* Sidebar colors */
 @define-color sidebar_bg_color #191c20;
-@define-color sidebar_fg_color #c3c7cf;
-@define-color sidebar_border_color #42474e;
+@define-color sidebar_fg_color #c3c6cf;
+@define-color sidebar_border_color #43474e;
 @define-color sidebar_backdrop_color @sidebar_bg_color;
 
 /* Secondary colors */
-@define-color secondary_bg_color #3b4858;
-@define-color secondary_fg_color #d6e3f7;
+@define-color secondary_bg_color #3c4758;
+@define-color secondary_fg_color #d8e3f8;
 
 /* Success colors */
-@define-color success_color #d6bee4;
-@define-color success_bg_color #523f5f;
-@define-color success_fg_color #f2daff;
+@define-color success_color #d8bde3;
+@define-color success_bg_color #543f5e;
+@define-color success_fg_color #f5d9ff;
 
 /* Warning colors */
 @define-color warning_color #ffb4ab;
@@ -62,7 +62,7 @@
 @define-color error_fg_color #ffdad6;
 
 /* Border and outline colors */
-@define-color border_color #42474e;
+@define-color border_color #43474e;
 @define-color outline_color #8d9199;
 
 @define-color scrollbar_outline_color #8d9199;

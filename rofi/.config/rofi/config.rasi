@@ -25,6 +25,15 @@ configuration {
     sorting-method: "fzf";
     case-sensitive: false;
     hover-select: true;
+
+    kb-row-up: "Up,Alt+k";
+    kb-row-down: "Down,Alt+j";
+
+    kb-mode-previous: "Shift+Left,Alt+h";
+    kb-mode-next: "Shift+Right,Alt+l";
+
+    kb-accept-entry: "Return,Alt+o";
+    kb-cancel: "Escape";
 }
 
 * {
