@@ -44,6 +44,7 @@ return {
 				"markdown_inline",
 				"regex",
 				"rasi",
+        "vue"
 			}
 
 			-- Ensure all parsers are installed

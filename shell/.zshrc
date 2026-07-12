@@ -166,7 +166,7 @@ alias mv='mv -i'
 alias rm='rm -i'
 alias ln='ln -i'
 alias nano='nvim'
-alias 'sudo nano'='sudo nvim'
+alias ssh="kitty +kitten ssh"
 
 # ===== Dev Aliases =====
 alias vc= 'code . && sleep 0.3 && exit'
@@ -203,3 +203,7 @@ zstyle ':completion:*:descriptions' format '%F{yellow}-- %d --%f'
 zstyle ':completion:*:warnings' format '%F{red}-- no matches found --%f'
 
 eval "$(ShiftTab --init zsh)"
+
+export NVM_DIR="$HOME/.config/nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"                   # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion

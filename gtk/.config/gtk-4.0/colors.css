@@ -4,52 +4,52 @@
 */
 
 /* Primary accent colors */
-@define-color accent_color #a3c9fe;
-@define-color accent_bg_color #a3c9fe;
-@define-color accent_fg_color #00315c;
+@define-color accent_color #b7c4ff;
+@define-color accent_bg_color #b7c4ff;
+@define-color accent_fg_color #1e2d61;
 
 /* Window colors */
-@define-color window_bg_color #111418;
-@define-color window_fg_color #e1e2e8;
+@define-color window_bg_color #121318;
+@define-color window_fg_color #e3e1e9;
 
 /* Headerbar colors */
-@define-color headerbar_bg_color #1d2024;
-@define-color headerbar_fg_color #e1e2e8;
-@define-color headerbar_border_color #43474e;
+@define-color headerbar_bg_color #1e1f25;
+@define-color headerbar_fg_color #e3e1e9;
+@define-color headerbar_border_color #45464f;
 @define-color headerbar_backdrop_color @headerbar_bg_color;
 @define-color headerbar_shade_color #000000;
 
 /* View colors */
-@define-color view_bg_color #111418;
-@define-color view_fg_color #e1e2e8;
+@define-color view_bg_color #121318;
+@define-color view_fg_color #e3e1e9;
 
 /* Card colors */
-@define-color card_bg_color #191c20;
-@define-color card_fg_color #e1e2e8;
+@define-color card_bg_color #1a1b21;
+@define-color card_fg_color #e3e1e9;
 @define-color card_shade_color #000000;
 
 /* Dialog colors */
-@define-color dialog_bg_color #272a2f;
-@define-color dialog_fg_color #e1e2e8;
+@define-color dialog_bg_color #292a2f;
+@define-color dialog_fg_color #e3e1e9;
 
 /* Popover colors */
-@define-color popover_bg_color #1d2024;
-@define-color popover_fg_color #e1e2e8;
+@define-color popover_bg_color #1e1f25;
+@define-color popover_fg_color #e3e1e9;
 
 /* Sidebar colors */
-@define-color sidebar_bg_color #191c20;
-@define-color sidebar_fg_color #c3c6cf;
-@define-color sidebar_border_color #43474e;
+@define-color sidebar_bg_color #1a1b21;
+@define-color sidebar_fg_color #c6c5d0;
+@define-color sidebar_border_color #45464f;
 @define-color sidebar_backdrop_color @sidebar_bg_color;
 
 /* Secondary colors */
-@define-color secondary_bg_color #3c4758;
-@define-color secondary_fg_color #d8e3f8;
+@define-color secondary_bg_color #424659;
+@define-color secondary_fg_color #dee1f9;
 
 /* Success colors */
-@define-color success_color #d8bde3;
-@define-color success_bg_color #543f5e;
-@define-color success_fg_color #f5d9ff;
+@define-color success_color #e3bada;
+@define-color success_bg_color #5c3d57;
+@define-color success_fg_color #ffd7f5;
 
 /* Warning colors */
 @define-color warning_color #ffb4ab;
@@ -62,10 +62,10 @@
 @define-color error_fg_color #ffdad6;
 
 /* Border and outline colors */
-@define-color border_color #43474e;
-@define-color outline_color #8d9199;
+@define-color border_color #45464f;
+@define-color outline_color #90909a;
 
-@define-color scrollbar_outline_color #8d9199;
+@define-color scrollbar_outline_color #90909a;
 
 /* Legacy GTK3 compatibility */
 @define-color theme_bg_color @window_bg_color;

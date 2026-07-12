@@ -2,7 +2,7 @@
 @import "colors.rasi"
 
 configuration {
-    modi: "drun,custom-run:~/.config/rofi/custom-run.sh,filebrowser,window,config-menu:~/.config/rofi/config-menu.sh,power-menu:~/.config/rofi/power-menu.sh";
+    modi: "drun,custom-run:~/.config/rofi/custom-run.sh,config-menu:~/.config/rofi/config-menu.sh,power-menu:~/.config/rofi/power-menu.sh";
     show-icons: true;
     font: "JetBrains Mono Nerd Font 11";
     fullscreen: false;
@@ -14,8 +14,6 @@ configuration {
     window-format: "{w}    {c}   {t}";
     display-drun: "Apps";
     display-custom-run: "Run";
-    display-filebrowser: "Files";
-    display-window: "Windows";
     display-config-menu: "Configs";
     display-power-menu: "Power";
     sidebar-mode: true;
