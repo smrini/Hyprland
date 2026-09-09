@@ -1,39 +1,30 @@
 ---@type LazySpec
 ---Preview markdown files in browser
----Live updates while editing
+---Pure Lua, zero npm dependencies — maintained fork of the now-unmaintained
+---iamcco/markdown-preview.nvim. Also renders Mermaid diagrams and KaTeX math.
+
 return {
-	"iamcco/markdown-preview.nvim",
+	"selimacerbas/markdown-preview.nvim",
+	dependencies = { "selimacerbas/live-server.nvim" },
 	ft = { "markdown" },
 	cmd = {
 		"MarkdownPreview",
 		"MarkdownPreviewStop",
-		"MarkdownPreviewToggle",
+		"MarkdownPreviewRefresh",
 	},
-	build = "cd app && npm install",
 	keys = {
-		{ "<leader>mp", "<cmd>MarkdownPreviewToggle<cr>", ft = "markdown", desc = "Markdown preview toggle" },
+		{ "<leader>mp", "<cmd>MarkdownPreview<cr>", ft = "markdown", desc = "Markdown preview: start" },
+		{ "<leader>mS", "<cmd>MarkdownPreviewStop<cr>", ft = "markdown", desc = "Markdown preview: stop" },
+		{ "<leader>mr", "<cmd>MarkdownPreviewRefresh<cr>", ft = "markdown", desc = "Markdown preview: refresh" },
 	},
-	init = function()
-		vim.g.mkdp_theme = "dark"
-		vim.g.mkdp_auto_close = 1
-		vim.g.mkdp_refresh_slow = 0
-		vim.g.mkdp_preview_options = {
-			mkit = {},
-			katex = {},
-			uml = {},
-			maid = {},
-			disable_sync_scroll = 0,
-			sync_scroll_type = "middle",
-			hide_yaml_meta = 1,
-			sequence_diagrams = {},
-			flowchart_diagrams = {},
-			content_editable = false,
-			disable_filename = 0,
-			toc = {},
-		}
-		vim.g.mkdp_markdown_css = ""
-		vim.g.mkdp_highlight_css = ""
-		vim.g.mkdp_port = ""
-		vim.g.mkdp_page_title = "「${name}」"
+	opts = {
+		instance_mode = "takeover", -- one shared browser tab; use "multi" for one tab per instance
+		port = 0,
+		open_browser = true,
+		default_theme = "dark",
+		debounce_ms = 300,
+	},
+	config = function(_, opts)
+		require("markdown_preview").setup(opts)
 	end,
 }

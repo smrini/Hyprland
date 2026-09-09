@@ -21,22 +21,22 @@ return {
 		dependencies = { "williamboman/mason.nvim" },
 		opts = {
 			ensure_installed = {
-				"ts_ls", -- TypeScript / JavaScript
-				"vue_ls", -- Vue / Nuxt
-				"html", -- HTML
-				"cssls", -- CSS / SCSS / Less
-				"tailwindcss", -- Tailwind CSS
-				"emmet_ls", -- Emmet (HTML/JSX expansion)
-				"intelephense", -- PHP / Laravel
-				"jdtls", -- Java
-				"lua_ls", -- Lua (for your Neovim config)
-				"bashls", -- Bash / shell scripts
-				"jsonls", -- JSON
-				"dockerls", -- Dockerfile
-				"docker_compose_language_service", -- docker-compose.yml
-				"sqlls", -- SQL
+				"ts_ls",
+				"vue_ls",
+				"html",
+				"cssls",
+				"tailwindcss",
+				"emmet_ls",
+				"intelephense",
+				"jdtls",
+				"lua_ls",
+				"bashls",
+				"jsonls",
+				"dockerls",
+				"docker_compose_language_service",
+				"sqlls",
 			},
-			automatic_installation = true,
+			automatic_enable = false,
 		},
 	},
 }
